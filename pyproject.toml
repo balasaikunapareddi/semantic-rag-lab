@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-rag-lab"
+version = "0.1.0"
+description = "Meaning-preserving semantic search lab: a fictional enterprise-IT help-center retrieval system that compares keyword, dense, hybrid, unrestricted LLM rewriting, and constraint-preserving semantic augmentation, so a question can be understood better without losing the identifiers, numbers, and exclusions that made it specific."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Bala Sai Kunapareddi" }]
+dependencies = [
+    "pydantic>=2",
+    "numpy>=1.26",
+    "fastembed>=0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+live = ["litellm>=1.0"]
+
+[project.scripts]
+semantic-rag-demo = "semantic_rag_lab.demo:main"
+semantic-rag-benchmark = "semantic_rag_lab.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

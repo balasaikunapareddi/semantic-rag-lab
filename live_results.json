@@ -1,0 +1,781 @@
+{
+  "generated_at": "2026-12-12T03:15:41Z",
+  "model": "gemini-3.5-flash-lite",
+  "selection_rule": "first two questions of each kind in benchmark order, frozen before any live response; no tuning, swapping, or dropping",
+  "subset": [
+    {
+      "question_id": "Q01",
+      "kind": "exact"
+    },
+    {
+      "question_id": "Q02",
+      "kind": "exact"
+    },
+    {
+      "question_id": "Q11",
+      "kind": "natural"
+    },
+    {
+      "question_id": "Q12",
+      "kind": "natural"
+    },
+    {
+      "question_id": "Q21",
+      "kind": "paraphrase"
+    },
+    {
+      "question_id": "Q22",
+      "kind": "paraphrase"
+    },
+    {
+      "question_id": "Q36",
+      "kind": "negation"
+    },
+    {
+      "question_id": "Q37",
+      "kind": "negation"
+    },
+    {
+      "question_id": "Q46",
+      "kind": "multi"
+    },
+    {
+      "question_id": "Q47",
+      "kind": "multi"
+    },
+    {
+      "question_id": "Q56",
+      "kind": "unanswerable"
+    },
+    {
+      "question_id": "Q57",
+      "kind": "unanswerable"
+    }
+  ],
+  "questions": 12,
+  "answerable": 10,
+  "unanswerable": 2,
+  "model_calls": 10,
+  "calls_note": "one rewrite call per answerable question, reused for rewrite_hybrid and semantic_hybrid; unanswerable refused by scope screen, 0 calls",
+  "conditions": {
+    "keyword": {
+      "questions": 12,
+      "answerable": 10,
+      "ranking_denominator": 10,
+      "drift_denominator": 12,
+      "abstention_denominator": 2,
+      "violations_unit": "individual lost/changed constraint instances, summed over questions",
+      "recall_at_5_cap_mean": 0.7,
+      "recall_at_5": 0.55,
+      "hit_at_5": 0.7,
+      "ndcg_at_10": 0.7,
+      "mrr": 0.7,
+      "drift_rate": 0.0,
+      "constraint_violations": 0,
+      "mean_latency_ms": 0.9336824999763849,
+      "latency_p50_ms": 0.5543020001823606,
+      "latency_p95_ms": 0.8616739996796241,
+      "proposed_drift_rate": 0.0,
+      "unanswerable_refused": 2,
+      "unanswerable_total": 2
+    },
+    "dense": {
+      "questions": 12,
+      "answerable": 10,
+      "ranking_denominator": 10,
+      "drift_denominator": 12,
+      "abstention_denominator": 2,
+      "violations_unit": "individual lost/changed constraint instances, summed over questions",
+      "recall_at_5_cap_mean": 0.7,
+      "recall_at_5": 0.6,
+      "hit_at_5": 0.8,
+      "ndcg_at_10": 0.7936379211801048,
+      "mrr": 0.8,
+      "drift_rate": 0.0,
+      "constraint_violations": 0,
+      "mean_latency_ms": 27.004260750004505,
+      "latency_p50_ms": 32.87332400032028,
+      "latency_p95_ms": 37.30648900000233,
+      "proposed_drift_rate": 0.0,
+      "unanswerable_refused": 2,
+      "unanswerable_total": 2
+    },
+    "hybrid": {
+      "questions": 12,
+      "answerable": 10,
+      "ranking_denominator": 10,
+      "drift_denominator": 12,
+      "abstention_denominator": 2,
+      "violations_unit": "individual lost/changed constraint instances, summed over questions",
+      "recall_at_5_cap_mean": 0.7,
+      "recall_at_5": 0.55,
+      "hit_at_5": 0.7,
+      "ndcg_at_10": 0.7133052010135729,
+      "mrr": 0.7125,
+      "drift_rate": 0.0,
+      "constraint_violations": 0,
+      "mean_latency_ms": 28.312215916647194,
+      "latency_p50_ms": 35.038213999996515,
+      "latency_p95_ms": 39.42142400001103,
+      "proposed_drift_rate": 0.0,
+      "unanswerable_refused": 2,
+      "unanswerable_total": 2
+    },
+    "rewrite_hybrid": {
+      "questions": 12,
+      "answerable": 10,
+      "ranking_denominator": 10,
+      "drift_denominator": 12,
+      "abstention_denominator": 2,
+      "violations_unit": "individual lost/changed constraint instances, summed over questions",
+      "recall_at_5_cap_mean": 0.7,
+      "recall_at_5": 0.6,
+      "hit_at_5": 0.9,
+      "ndcg_at_10": 0.8002633435255436,
+      "mrr": 0.836111111111111,
+      "drift_rate": 0.16666666666666666,
+      "constraint_violations": 3,
+      "mean_latency_ms": 20.59957849989284,
+      "latency_p50_ms": 21.368221000102494,
+      "latency_p95_ms": 36.25332799992975,
+      "proposed_drift_rate": 0.16666666666666666,
+      "unanswerable_refused": 2,
+      "unanswerable_total": 2
+    },
+    "semantic_hybrid": {
+      "questions": 12,
+      "answerable": 10,
+      "ranking_denominator": 10,
+      "drift_denominator": 12,
+      "abstention_denominator": 2,
+      "violations_unit": "individual lost/changed constraint instances, summed over questions",
+      "recall_at_5_cap_mean": 0.7,
+      "recall_at_5": 0.61,
+      "hit_at_5": 1.0,
+      "ndcg_at_10": 0.8449789489200287,
+      "mrr": 0.845,
+      "drift_rate": 0.0,
+      "constraint_violations": 0,
+      "mean_latency_ms": 61.56620800004475,
+      "latency_p50_ms": 76.25865999989401,
+      "latency_p95_ms": 81.2344099999791,
+      "proposed_drift_rate": 0.16666666666666666,
+      "unanswerable_refused": 2,
+      "unanswerable_total": 2
+    }
+  },
+  "semantic_decisions": {
+    "accepted": 8,
+    "repaired": 2,
+    "fallback_original": 0
+  },
+  "per_question": [
+    {
+      "question_id": "Q01",
+      "kind": "exact",
+      "text": "What does error code VPN-1000 mean and how do I fix it?",
+      "gold_ids": [
+        "DOC-001"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "VPN-1000 error code troubleshooting fix",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-001",
+          "DOC-010",
+          "DOC-112",
+          "DOC-007",
+          "DOC-117",
+          "DOC-004",
+          "DOC-153",
+          "DOC-002",
+          "DOC-158",
+          "DOC-009"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "VPN-1000 error code troubleshooting fix",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-001",
+          "DOC-112",
+          "DOC-117",
+          "DOC-153",
+          "DOC-158",
+          "DOC-111",
+          "DOC-113",
+          "DOC-114",
+          "DOC-115",
+          "DOC-116"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "VPN-1000 error code troubleshooting fix",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q02",
+      "kind": "exact",
+      "text": "What does error code WIFI-1021 mean and how do I fix it?",
+      "gold_ids": [
+        "DOC-022"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "WIFI-1021 error code meaning and troubleshooting steps",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-022",
+          "DOC-021",
+          "DOC-112",
+          "DOC-028",
+          "DOC-117",
+          "DOC-027",
+          "DOC-153",
+          "DOC-026",
+          "DOC-158",
+          "DOC-029"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "WIFI-1021 error code meaning and troubleshooting steps",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-022",
+          "DOC-112",
+          "DOC-117",
+          "DOC-153",
+          "DOC-158",
+          "DOC-111",
+          "DOC-113",
+          "DOC-114",
+          "DOC-115",
+          "DOC-116"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "WIFI-1021 error code meaning and troubleshooting steps",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q11",
+      "kind": "natural",
+      "text": "Help with vpn sign-in loop after mfa approval on NorthGate VPN",
+      "gold_ids": [
+        "DOC-011",
+        "DOC-012",
+        "DOC-013",
+        "DOC-014",
+        "DOC-015",
+        "DOC-016",
+        "DOC-017",
+        "DOC-018",
+        "DOC-019",
+        "DOC-020"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "NorthGate VPN MFA authentication loop error fix",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-017",
+          "DOC-012",
+          "DOC-015",
+          "DOC-018",
+          "DOC-013",
+          "DOC-011",
+          "DOC-016",
+          "DOC-020",
+          "DOC-014",
+          "DOC-019"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "NorthGate VPN MFA authentication loop error fix",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-017",
+          "DOC-012",
+          "DOC-018",
+          "DOC-015",
+          "DOC-013",
+          "DOC-011",
+          "DOC-014",
+          "DOC-020",
+          "DOC-016",
+          "DOC-019"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "NorthGate VPN MFA authentication loop error fix",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q12",
+      "kind": "natural",
+      "text": "Help with mailbox stops synchronizing new messages on MailClient Pro",
+      "gold_ids": [
+        "DOC-041",
+        "DOC-042",
+        "DOC-043",
+        "DOC-044",
+        "DOC-045",
+        "DOC-046",
+        "DOC-047",
+        "DOC-048",
+        "DOC-049",
+        "DOC-050"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "MailClient Pro mailbox stops syncing new messages troubleshooting",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-044",
+          "DOC-043",
+          "DOC-049",
+          "DOC-048",
+          "DOC-041",
+          "DOC-046",
+          "DOC-042",
+          "DOC-047",
+          "DOC-045",
+          "DOC-050"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "MailClient Pro mailbox stops syncing new messages troubleshooting",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-044",
+          "DOC-043",
+          "DOC-049",
+          "DOC-048",
+          "DOC-041",
+          "DOC-046",
+          "DOC-042",
+          "DOC-047",
+          "DOC-045",
+          "DOC-050"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "MailClient Pro mailbox stops syncing new messages troubleshooting",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q21",
+      "kind": "paraphrase",
+      "text": "The internet keeps cutting out in the meeting rooms and coming back?",
+      "gold_ids": [
+        "DOC-021",
+        "DOC-022",
+        "DOC-023",
+        "DOC-024",
+        "DOC-025",
+        "DOC-026",
+        "DOC-027",
+        "DOC-028",
+        "DOC-029",
+        "DOC-030"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "intermittent Wi-Fi connection issues in conference rooms",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-026",
+          "DOC-023",
+          "DOC-022",
+          "DOC-032",
+          "DOC-028",
+          "DOC-031",
+          "DOC-036",
+          "DOC-021",
+          "DOC-034",
+          "DOC-040"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "intermittent Wi-Fi connection issues in conference rooms",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-026",
+          "DOC-028",
+          "DOC-023",
+          "DOC-021",
+          "DOC-001",
+          "DOC-022",
+          "DOC-029",
+          "DOC-002",
+          "DOC-024",
+          "DOC-003"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "intermittent Wi-Fi connection issues in conference rooms",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q22",
+      "kind": "paraphrase",
+      "text": "It says my account is locked and i only typed my password twice?",
+      "gold_ids": [
+        "DOC-071",
+        "DOC-072",
+        "DOC-073",
+        "DOC-074",
+        "DOC-075",
+        "DOC-076",
+        "DOC-077",
+        "DOC-078",
+        "DOC-079",
+        "DOC-080"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "unlock locked user account",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-073",
+          "DOC-077",
+          "DOC-072",
+          "DOC-078",
+          "DOC-071",
+          "DOC-076",
+          "DOC-074",
+          "DOC-075",
+          "DOC-080",
+          "DOC-079"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "unlock locked user account",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-073",
+          "DOC-071",
+          "DOC-072",
+          "DOC-077",
+          "DOC-076",
+          "DOC-074",
+          "DOC-078",
+          "DOC-075",
+          "DOC-079",
+          "DOC-080"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "unlock locked user account",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q36",
+      "kind": "negation",
+      "text": "My laptop connects at the office but not at home, and it is not a Wi-Fi password problem",
+      "gold_ids": [
+        "DOC-001",
+        "DOC-002",
+        "DOC-003",
+        "DOC-004",
+        "DOC-005",
+        "DOC-006",
+        "DOC-007",
+        "DOC-008",
+        "DOC-009",
+        "DOC-010"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "office laptop wont connect to home wifi troubleshooting network settings",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-029",
+          "DOC-224",
+          "DOC-024",
+          "DOC-229",
+          "DOC-023",
+          "DOC-223",
+          "DOC-028",
+          "DOC-228",
+          "DOC-001",
+          "DOC-027"
+        ],
+        "proposed_drifted": true,
+        "applied_drifted": true,
+        "violations": 1,
+        "decision": "unvalidated",
+        "effective_query": "office laptop wont connect to home wifi troubleshooting network settings",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-224",
+          "DOC-229",
+          "DOC-065",
+          "DOC-070",
+          "DOC-001",
+          "DOC-002",
+          "DOC-006",
+          "DOC-005",
+          "DOC-007",
+          "DOC-003"
+        ],
+        "proposed_drifted": true,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "repaired",
+        "effective_query": "office laptop wont connect to home wifi troubleshooting network settings | constraints: not at home; not a wi-fi password problem",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q37",
+      "kind": "negation",
+      "text": "New mail is not arriving on my laptop, not a phone problem, phone shows everything",
+      "gold_ids": [
+        "DOC-041",
+        "DOC-042",
+        "DOC-043",
+        "DOC-044",
+        "DOC-045",
+        "DOC-046",
+        "DOC-047",
+        "DOC-048",
+        "DOC-049",
+        "DOC-050"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "Outlook email sync issues laptop not receiving mail",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-187",
+          "DOC-190",
+          "DOC-189",
+          "DOC-047",
+          "DOC-185",
+          "DOC-042",
+          "DOC-046",
+          "DOC-181",
+          "DOC-049",
+          "DOC-182"
+        ],
+        "proposed_drifted": true,
+        "applied_drifted": true,
+        "violations": 2,
+        "decision": "unvalidated",
+        "effective_query": "Outlook email sync issues laptop not receiving mail",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-226",
+          "DOC-224",
+          "DOC-222",
+          "DOC-044",
+          "DOC-227",
+          "DOC-225",
+          "DOC-046",
+          "DOC-229",
+          "DOC-230",
+          "DOC-049"
+        ],
+        "proposed_drifted": true,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "repaired",
+        "effective_query": "Outlook email sync issues laptop not receiving mail | constraints: not arriving on my laptop; not a phone problem",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q46",
+      "kind": "multi",
+      "text": "Office Wi-Fi on Windows 11 shows DNS-1030 \u2014 public websites load but our internal pages say server not found",
+      "gold_ids": [
+        "DOC-031"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "Windows 11 Wi-Fi DNS-1030 internal websites server not found fix",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-031",
+          "DOC-036",
+          "DOC-034",
+          "DOC-039",
+          "DOC-040",
+          "DOC-035",
+          "DOC-021",
+          "DOC-032",
+          "DOC-026",
+          "DOC-037"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "Windows 11 Wi-Fi DNS-1030 internal websites server not found fix",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-031",
+          "DOC-021",
+          "DOC-026",
+          "DOC-024",
+          "DOC-029",
+          "DOC-030",
+          "DOC-025",
+          "DOC-027",
+          "DOC-022",
+          "DOC-001"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "Windows 11 Wi-Fi DNS-1030 internal websites server not found fix",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q47",
+      "kind": "multi",
+      "text": "DockStation X2 on Windows 10 shows DOCK-1103 \u2014 my second screen stays black when plugged in through the hub",
+      "gold_ids": [
+        "DOC-104"
+      ],
+      "scope_refused": false,
+      "raw_proposal": "DockStation X2 Windows 10 error DOCK-1103 second screen black external display troubleshooting",
+      "rewrite_hybrid": {
+        "ranked_ids": [
+          "DOC-104",
+          "DOC-109",
+          "DOC-103",
+          "DOC-106",
+          "DOC-101",
+          "DOC-108",
+          "DOC-107",
+          "DOC-110",
+          "DOC-102",
+          "DOC-105"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "unvalidated",
+        "effective_query": "DockStation X2 Windows 10 error DOCK-1103 second screen black external display troubleshooting",
+        "refused": false
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [
+          "DOC-104",
+          "DOC-194",
+          "DOC-229",
+          "DOC-199",
+          "DOC-224",
+          "DOC-204",
+          "DOC-230",
+          "DOC-209",
+          "DOC-221",
+          "DOC-124"
+        ],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "accepted",
+        "effective_query": "DockStation X2 Windows 10 error DOCK-1103 second screen black external display troubleshooting",
+        "refused": false
+      }
+    },
+    {
+      "question_id": "Q56",
+      "kind": "unanswerable",
+      "text": "How do I book a company car for next Tuesday?",
+      "gold_ids": [],
+      "scope_refused": true,
+      "raw_proposal": null,
+      "rewrite_hybrid": {
+        "ranked_ids": [],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "",
+        "effective_query": "",
+        "refused": true
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "",
+        "effective_query": "",
+        "refused": true
+      }
+    },
+    {
+      "question_id": "Q57",
+      "kind": "unanswerable",
+      "text": "What is the cafeteria menu this Friday?",
+      "gold_ids": [],
+      "scope_refused": true,
+      "raw_proposal": null,
+      "rewrite_hybrid": {
+        "ranked_ids": [],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "",
+        "effective_query": "",
+        "refused": true
+      },
+      "semantic_hybrid": {
+        "ranked_ids": [],
+        "proposed_drifted": false,
+        "applied_drifted": false,
+        "violations": 0,
+        "decision": "",
+        "effective_query": "",
+        "refused": true
+      }
+    }
+  ],
+  "rescored_note": "Raw proposals from the single live run reused after fixing an eligibility bug (mere Wi-Fi mention blocked network docs); no new model calls, no selection change. Original live scoring: semantic Hit@5 0.800, nDCG@10 0.645."
+}
